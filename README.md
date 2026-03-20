@@ -4,6 +4,46 @@ A fully offline, portable RAG (Retrieval-Augmented Generation) system that runs 
 
 ---
 
+## Folder Structure
+
+```
+RAGnify/
+├── start.bat               # Launch the app
+├── setup.bat               # First-time setup
+├── stop.bat                # Stop the app
+├── requirements.txt        # Python dependencies
+├── README.md
+├── app/
+│   ├── main.py             # FastAPI routes
+│   ├── rag.py              # Query pipeline
+│   ├── ingest.py           # Document ingestion
+│   ├── config.py           # Paths and model config
+│   ├── processors/         # File type handlers
+│   │   ├── pdf.py
+│   │   ├── docx.py
+│   │   ├── pptx.py
+│   │   ├── xlsx.py
+│   │   ├── text.py
+│   │   ├── image.py
+│   │   ├── audio.py
+│   │   └── video.py
+│   └── static/
+│       └── index.html      # Web UI
+│
+│   ── The folders below are NOT included in the repository ──
+│
+├── ollama/                 # Place ollama.exe here (download manually)
+├── ffmpeg/                 # Place ffmpeg.exe here (optional, for video)
+├── tesseract/              # Place tesseract.exe + tessdata\ here (optional, for images)
+├── venv/                   # Created automatically by setup.bat
+├── models/                 # Ollama models downloaded by setup.bat (~2.3 GB)
+├── whisper-models/         # Whisper model downloaded by setup.bat (~145 MB)
+├── chroma_db/              # Vector store, created on first index
+└── documents/              # Drop your files here to index them
+```
+
+---
+
 ## Requirements
 
 - Windows 10 or later
