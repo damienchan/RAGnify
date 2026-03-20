@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+chromadb
+pdfplumber
+python-docx
+python-pptx
+openpyxl
+pytesseract
+openai-whisper
+requests
+httpx

@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# App runtime
+app.log
+chroma_db/
+
+# User documents (personal data)
+documents/
+
+# Ollama models (large binaries, downloaded by setup.bat)
+models/
+whisper-models/
+
+# Portable binaries (downloaded manually per README)
+ollama/
+ffmpeg/
+tesseract/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
